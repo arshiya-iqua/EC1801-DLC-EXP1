@@ -85,6 +85,7 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="1528" height="812" alt="Screenshot 2026-11-27 090413" src="https://github.com/user-attachments/assets/84abca13-160f-46cf-a8e9-19dcc3e27fe2" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
